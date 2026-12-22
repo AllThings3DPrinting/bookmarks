@@ -151,11 +151,14 @@ class ApiError extends Error {
 
 async function api(method = "GET", body) {
   if (method === "GET") {
+    let savedPreferences = {};
+    try {
+      savedPreferences = JSON.parse(localStorage.getItem(PREFERENCES_STORAGE_KEY) || "null") || {};
+    } catch {}
     try {
       const saved = JSON.parse(localStorage.getItem(LIBRARY_STORAGE_KEY) || "null");
       if (saved && Array.isArray(saved.categories) && Number.isSafeInteger(saved.revision)) {
-        const savedPreferences = JSON.parse(localStorage.getItem(PREFERENCES_STORAGE_KEY) || "null");
-        return { categories: saved.categories, revision: saved.revision, preferences: savedPreferences || {}, user: { user_id: "local", display_name: "Local editor", is_admin: false } };
+        return { categories: saved.categories, revision: saved.revision, preferences: savedPreferences, user: { user_id: "local", display_name: "Local editor", is_admin: false } };
       }
     } catch {}
     try {
@@ -165,11 +168,11 @@ async function api(method = "GET", body) {
       return {
         categories: Array.isArray(backup.categories) ? backup.categories : [],
         revision: Number.isSafeInteger(backup.revision) ? backup.revision : 0,
-        preferences: {},
+        preferences: savedPreferences,
         user: { user_id: "local", display_name: "Local editor", is_admin: false }
       };
     } catch {
-      return { categories: [], revision: 0, preferences: {}, user: { user_id: "local", display_name: "Local editor", is_admin: false } };
+      return { categories: [], revision: 0, preferences: savedPreferences, user: { user_id: "local", display_name: "Local editor", is_admin: false } };
     }
   }
   if (method === "PUT") {
@@ -335,7 +338,7 @@ function getHelpTourSteps() {
     {
       selector: "#display-settings",
       title: "Make the page yours",
-      description: "Display settings control themes, columns, notes, favicons, and more. These preferences are saved to your account."
+      description: "Display settings control themes, columns, notes, favicons, and more. These preferences are saved in this browser."
     },
     {
       selector: "#reload",
@@ -1233,7 +1236,7 @@ async function saveUserPreferences(value, closeDialog = false, notify = true) {
     draftPreferences = null;
     applyPreferences(preferences);
     render();
-    if (notify) setStatus("Display settings saved for your account.");
+    if (notify) setStatus("Display settings saved in this browser.");
     if (closeDialog) settingsDialog.close();
     if (usageChangedDuringSave) scheduleBookmarkUsageSave();
     return true;
