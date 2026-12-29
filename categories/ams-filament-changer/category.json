@@ -1,0 +1,25 @@
+{
+  "name": "AMS / Filament Changer",
+  "bookmarks": [
+    {
+      "url": "https://us.store.bambulab.com/products/ams-multicolor-printing",
+      "notes": "Bambu Lab Automatic Material System for multi-color printing.",
+      "title": "AMS"
+    },
+    {
+      "url": "https://github.com/ArmoredTurtle/BoxTurtle",
+      "notes": "Open source multi-color filament system.",
+      "title": "BoxTurtle"
+    },
+    {
+      "url": "https://store.creality.com/products/cfs-creality-filament-system",
+      "notes": "Creality Filament System for multi-color printing.",
+      "title": "CFS"
+    },
+    {
+      "url": "https://github.com/EtteGit/EnragedRabbitProject",
+      "notes": "Multi-color addon for Voron 3D printers.",
+      "title": "EnragedRabbitProject"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Control Software",
+  "bookmarks": [
+    {
+      "url": "https://bambuddy.cool/",
+      "notes": "Self-hosted print management tool for Bambu Lab printers with real-time monitoring, print archiving, scheduling, and notifications.",
+      "title": "Bambuddy",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=bambuddy.cool&sz=128"
+    },
+    {
+      "url": "https://github.com/codeofaxel/Kiln",
+      "notes": "MCP server for AI agents to control 3D printers. Can also design printable parts with OpenSCAD, with Git-style version history.",
+      "title": "Kiln"
+    },
+    {
+      "url": "https://octoprint.org/",
+      "notes": "Web interface for 3D printer.",
+      "title": "OctoPrint",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=octoprint.org&sz=128"
+    },
+    {
+      "url": "https://polar3d.com/",
+      "notes": "Cloud platform for remotely monitoring and controlling 3D printers from a browser or phone, for individual makers, classrooms, and print farms.",
+      "title": "Polar3D"
+    },
+    {
+      "url": "https://printertools.app/",
+      "notes": "Native Apple and Android dashboard for managing 3D printers from different brands, with real-time print status, live cameras, and file management.",
+      "title": "Printer Tools"
+    },
+    {
+      "url": "https://github.com/kliment/Printrun",
+      "notes": "Pure Python 3d printing host software.",
+      "title": "PrintRun"
+    },
+    {
+      "url": "https://www.repetier.com/",
+      "notes": "Place, slice, preview and print.",
+      "title": "Repetier",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=www.repetier.com&sz=128"
+    },
+    {
+      "url": "https://simplyprint.io/",
+      "notes": "Cloud-based platform for remote monitoring, management, and automation of 3D printers.",
+      "title": "SimplyPrint"
+    },
+    {
+      "url": "https://www.spoolease.io/",
+      "notes": "Filament manager with weight & location tracking, printer slot configuration, slicer integration, printer monitoring, and NFC-powered automation - running locally and cloud-free.",
+      "title": "SpoolEase"
+    }
+  ]
+}

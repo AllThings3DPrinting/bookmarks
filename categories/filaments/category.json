@@ -1,0 +1,69 @@
+{
+  "name": "Filaments",
+  "bookmarks": [
+    {
+      "url": "https://www.creality.com/products/creality-filament-resin",
+      "notes": "",
+      "title": "Creality"
+    },
+    {
+      "url": "https://us.elegoo.com/collections/filaments",
+      "notes": "",
+      "title": "Elegoo",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=us.elegoo.com&sz=128"
+    },
+    {
+      "url": "https://www.hatchbox3d.com/",
+      "notes": "High-accuracy affordable filament, includes PLA, PLA PRO, ABS, PETG, TPU, carbon fiber, wood, glow-in-the-dark, and color changing with multiple surface finishes.",
+      "title": "Hatchbox 3D"
+    },
+    {
+      "url": "https://www.microcenter.com/category/4294866996/filaments-and-resins",
+      "notes": "",
+      "title": "Micro Center Filaments & Resins",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=www.microcenter.com&sz=128"
+    },
+    {
+      "url": "https://proto-pasta.com/",
+      "notes": "",
+      "title": "Protopasta",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=proto-pasta.com&sz=128"
+    },
+    {
+      "url": "https://store.sunlu.com/",
+      "notes": "",
+      "title": "SUNLU",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=store.sunlu.com&sz=128"
+    },
+    {
+      "url": "https://www.esun3d.com/filaments/",
+      "notes": "",
+      "title": "eSun",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=www.esun3d.com&sz=128"
+    },
+    {
+      "url": "https://www.tomsguide.com/us/3d-printing-materials,news-24392.html?utm_source=google&utm_medium=h5d&utm_campaign=h_tg_00359&gad_source=1&gad_campaignid=24149654775&gbraid=0AAAAAqzfqMbsTUMOivNawVklORV83ymfw&gclid=Cj0KCQiAionZBhDdARIsAF_NKo0M8tvkqC6nEVi4FjIhB456cLbfAAe9u-BV9cC7vbgieMuj5nWlz2oaAij4EALw_wcB",
+      "color": "default",
+      "notes": "",
+      "title": "3D Printing Materials: The Pros and Cons of each"
+    },
+    {
+      "url": "https://www.tomshardware.com/best-picks/best-filaments-for-3d-printing?utm_source=google&utm_medium=h5d&utm_campaign=h_th_00008&gad_source=1&gad_campaignid=23587185769&gbraid=0AAAABC3nCvjxTkMxwQxlBYPgdFvoDJqP2&gclid=Cj0KCQiAionZBhDdARIsAF_NKo0CjP54YYk2mSIW6wN4dpEabpA-1QM3IoDy0QkJGhvC2CunahvQDLAaAgA9EALw_wcB",
+      "color": "default",
+      "notes": "",
+      "title": "Best Filaments for 3D Printing 2026"
+    },
+    {
+      "url": "https://all3dp.com/1/3d-printer-filament-types-3d-printing-3d-filament/",
+      "color": "default",
+      "notes": "",
+      "title": "The Ultimate Filament Guide"
+    },
+    {
+      "url": "https://bambulab.com/en-us/filament/collections",
+      "color": "default",
+      "notes": "By Bambu Lab",
+      "title": "Ultimate 3D Printer Filament Guide"
+    }
+  ]
+}
