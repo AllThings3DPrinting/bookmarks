@@ -220,6 +220,7 @@
       cursor: pointer;
       font-size: 13px;
     }
+    .button-link { display: flex; width: fit-content; align-items: center; margin-top: 12px; text-decoration: none; }
     .button:hover { border-color: var(--accent); }
     .button.primary { border-color: var(--accent); background: var(--accent); color: var(--accent-contrast); font-weight: 700; }
     .button.danger { color: var(--danger); }
@@ -429,6 +430,7 @@
         <div>
           <h1>3D Printing Bookmarks</h1>
           <p>Useful links, organized and shared with your print team.</p>
+          <button class="button primary button-link" id="request-contributor-access" type="button">Request contributor access</button>
         </div>
         <div class="toolbar">
           <input id="search" type="search" placeholder="Search bookmarks and notes" aria-label="Search bookmarks and notes">
@@ -467,6 +469,24 @@
       <section id="categories" aria-label="Bookmark categories"></section>
     </main>
   </div>
+
+  <dialog id="contributor-request-dialog">
+    <form id="contributor-request-form">
+      <h2>Request contributor access</h2>
+      <p>Tell us your GitHub username and how you’d like to help. We’ll open a prefilled request on GitHub for you to review and submit.</p>
+      <label class="field">GitHub username
+        <input name="githubUsername" maxlength="39" autocomplete="username" placeholder="your-username" required>
+      </label>
+      <label class="field">How would you like to contribute?
+        <textarea name="reason" maxlength="2000" placeholder="Share what you’re interested in helping with…" required></textarea>
+      </label>
+      <p class="field-help">GitHub may ask you to sign in before you can submit the request.</p>
+      <div class="dialog-actions">
+        <button class="button" type="button" data-close>Cancel</button>
+        <button class="button primary" type="submit">Continue to GitHub</button>
+      </div>
+    </form>
+  </dialog>
 
   <input id="restore-file" type="file" accept=".json,application/json" hidden>
 

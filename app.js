@@ -25,6 +25,8 @@ const addUserDialog = document.querySelector("#add-user-dialog");
 const addUserForm = document.querySelector("#add-user-form");
 const restoreMessage = document.querySelector("#restore-message");
 const restoreConfirmButton = document.querySelector("#confirm-restore");
+const contributorRequestDialog = document.querySelector("#contributor-request-dialog");
+const contributorRequestForm = document.querySelector("#contributor-request-form");
 const compactToggle = document.querySelector("#compact-toggle");
 const categorySortSelect = document.querySelector("#category-sort");
 const columnCountSelect = document.querySelector("#column-count");
@@ -1670,12 +1672,27 @@ document.querySelector("#change-user").addEventListener("click", async () => {
   showAccess(message, true);
 });
 
-for (const dialog of [categoryDialog, bookmarkDialog, settingsDialog, restoreDialog, addUserDialog]) {
+for (const dialog of [categoryDialog, bookmarkDialog, settingsDialog, restoreDialog, addUserDialog, contributorRequestDialog]) {
   dialog.querySelector("[data-close]").addEventListener("click", () => dialog.close());
   dialog.addEventListener("click", event => {
     if (event.target === dialog) dialog.close();
   });
 }
+
+document.querySelector("#request-contributor-access").addEventListener("click", () => {
+  contributorRequestDialog.showModal();
+});
+
+contributorRequestForm.addEventListener("submit", event => {
+  event.preventDefault();
+  const username = contributorRequestForm.elements.githubUsername.value.trim();
+  const reason = contributorRequestForm.elements.reason.value.trim();
+  const issueUrl = new URL("https://github.com/AllThings3DPrinting/bookmarks/issues/new");
+  issueUrl.searchParams.set("title", `Contributor access request from ${username}`);
+  issueUrl.searchParams.set("body", `GitHub username: ${username}\n\nWhy I'd like to contribute:\n${reason}`);
+  window.open(issueUrl.toString(), "_blank", "noopener,noreferrer");
+  contributorRequestDialog.close();
+});
 
 categoriesElement.addEventListener("dragstart", event => {
   const target = event.target instanceof Element ? event.target : null;
