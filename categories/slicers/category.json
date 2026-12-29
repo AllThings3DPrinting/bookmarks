@@ -1,0 +1,68 @@
+{
+  "name": "Slicers",
+  "bookmarks": [
+    {
+      "url": "https://bambulab.com/en/download/studio",
+      "notes": "Slicer specific to Bambu Printers.",
+      "title": "BambuStudio"
+    },
+    {
+      "url": "https://craftbot.com/craftware",
+      "notes": "Free slicer for 3D printers.",
+      "title": "CraftWare"
+    },
+    {
+      "url": "https://ultimaker.com/software/ultimaker-cura/",
+      "notes": "Open source 3D printer / slicing GUI by Ultimaker.",
+      "title": "Cura"
+    },
+    {
+      "url": "https://grid.space/kiri/",
+      "notes": "Web based slicer for 3D printers, CNC mills, and Laser cutters.",
+      "title": "Kiri:Moto",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=grid.space&sz=128"
+    },
+    {
+      "url": "https://www.kisslicer.com/",
+      "notes": "Cross-platform slicer for STL files.",
+      "title": "KISSlicer"
+    },
+    {
+      "url": "https://github.com/MatterHackers/MatterControl",
+      "notes": "3D printing software.",
+      "title": "MatterControl"
+    },
+    {
+      "url": "https://github.com/OrcaSlicer/OrcaSlicer",
+      "notes": "Slicer forked from PrusaSlicer and BambuStudio.",
+      "title": "OrcaSlicer"
+    },
+    {
+      "url": "https://github.com/IridiumIO/PolyCut",
+      "notes": "Converts SVGs and images into G-Code to use a 3D printer as a vinyl cutter, pen plotter, or engraver. (open source)",
+      "title": "PolyCut"
+    },
+    {
+      "url": "https://www.prusa3d.com/p/prusaslicer/",
+      "notes": "Slicer specific to Prusa Printers.",
+      "title": "PrusaSlicer"
+    },
+    {
+      "url": "https://www.snapmaker.com/snapmaker-orca",
+      "color": "default",
+      "notes": "",
+      "title": "Snapmaker Orca software"
+    },
+    {
+      "url": "https://slic3r.org/",
+      "notes": "Open source 3D printing toolbox.",
+      "title": "Slic3r",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=slic3r.org&sz=128"
+    },
+    {
+      "url": "https://github.com/tomohiron907/Strecs3D",
+      "notes": "Generate optimized infill based on structural analysis.",
+      "title": "Strecs3D"
+    }
+  ]
+}

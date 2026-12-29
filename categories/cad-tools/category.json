@@ -1,0 +1,136 @@
+{
+  "name": "CAD Tools",
+  "bookmarks": [
+    {
+      "url": "https://www.grabcad.com/",
+      "color": "default",
+      "notes": "useful for reference parts.",
+      "title": "GrabCAD"
+    },
+    {
+      "url": "https://www.autodesk.com/products/autocad/overview",
+      "notes": "2D and 3D CAD design software. (commercial)",
+      "title": "AutoCAD"
+    },
+    {
+      "url": "https://www.autodesk.com/products/fusion-360/personal",
+      "notes": "3D CAD, CAM, and CAE tool for product design and manufacturing. (free for personal / non-commercial use)",
+      "title": "Autodesk Fusion 360"
+    },
+    {
+      "url": "https://www.autodesk.com/products/inventor/",
+      "notes": "",
+      "title": "Autodesk Inventor"
+    },
+    {
+      "url": "https://www.blender.org/",
+      "notes": "3D modeling and sculpting app. (open source)",
+      "title": "Blender",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=www.blender.org&sz=128"
+    },
+    {
+      "url": "https://github.com/gumyr/build123d",
+      "notes": "3D CAD design software for python programmers. (open source)",
+      "title": "build123d"
+    },
+    {
+      "url": "https://github.com/angel291592/caddiff",
+      "notes": "Command-line tool that diffs two revisions of a CAD assembly and reports what changed. (open source)",
+      "title": "caddiff"
+    },
+    {
+      "url": "https://cadoodlecad.com/",
+      "notes": "Offline drag-and-drop CAD app for Windows, macOS, Linux, and ChromeOS with boolean operations and STL, SVG, and OBJ export. (open source)",
+      "title": "CaDoodle"
+    },
+    {
+      "url": "https://declaracad.com/",
+      "notes": "3D CAD tool using Python. (open source)",
+      "title": "DeclaraCAD"
+    },
+    {
+      "url": "https://github.com/Fluid-CAD/FluidCAD",
+      "notes": "Browser based CAD tool that describes the 3D model with JavaScript. (open source)",
+      "title": "FluidCAD"
+    },
+    {
+      "url": "https://www.freecad.org/",
+      "notes": "",
+      "title": "FreeCAD"
+    },
+    {
+      "url": "https://openscad.org/",
+      "notes": "3D CAD tool that describes the 3D model with code. (open source)",
+      "title": "OpenSCAD"
+    },
+    {
+      "url": "https://www.onshape.com/en/",
+      "notes": "",
+      "title": "Onshape"
+    },
+    {
+      "url": "https://owlcad.com/",
+      "notes": "Browser-based parametric CAD for 3D printing with a print check and STL, 3MF, and STEP export. (freemium)",
+      "title": "OwlCAD"
+    },
+    {
+      "url": "https://www.plasticity.xyz/",
+      "notes": "Solid and surface modeling desktop app. (commercial)",
+      "title": "Plasticity",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=www.plasticity.xyz&sz=128"
+    },
+    {
+      "url": "https://prompt2cad.com/",
+      "notes": "Browser-based AI CAD tool that turns text prompts into parametric CAD models and exports STEP, DXF, STL, OBJ, and GLB. (freemium)",
+      "title": "Prompt2CAD"
+    },
+    {
+      "url": "https://www.rhino3d.com/",
+      "notes": "CAD application software. (commercial)",
+      "title": "Rhinoceros 3D"
+    },
+    {
+      "url": "https://www.shapr3d.com/",
+      "notes": "",
+      "title": "Shapr3D",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=www.shapr3d.com&sz=128"
+    },
+    {
+      "url": "https://sketchforge3d.com/",
+      "notes": "Browser based 3D modeling tool to shape, combine, refine, import, and export models. (open source)",
+      "title": "SketchForge",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=sketchforge3d.com&sz=128"
+    },
+    {
+      "url": "https://solidcraft.io/",
+      "notes": "Parametric CAD app for desktop and browser with sketch constraints, feature history, and optional AI control via MCP. (open source)",
+      "title": "SolidCraft"
+    },
+    {
+      "url": "https://www.solidworks.com/",
+      "notes": "3D CAD design software. (commercial)",
+      "title": "Solidworks"
+    },
+    {
+      "url": "https://solvespace.com/index.pl",
+      "notes": "Minimalist CAD software. (open source)",
+      "title": "SolveSpace",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=solvespace.com&sz=128"
+    },
+    {
+      "url": "https://github.com/Kai-Jungsthoefel/SOMA",
+      "notes": "Desktop app for designing parametric CadQuery models with an AI coding agent, with live 3D preview and STL/STEP export. (open source)",
+      "title": "SOMA"
+    },
+    {
+      "url": "https://www.tinkercad.com/",
+      "notes": "Browser based free app for 3D design, electronics, and coding.",
+      "title": "Tinkercad"
+    },
+    {
+      "url": "https://github.com/ricosjp/truck",
+      "notes": "Rust based CAD Kernel.",
+      "title": "Truck"
+    }
+  ]
+}

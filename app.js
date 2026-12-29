@@ -97,7 +97,7 @@ const USER_ID_STORAGE_KEY = "all-things-3d-printing-user-id";
 const LIBRARY_STORAGE_KEY = "all-things-3d-printing-library";
 const PREFERENCES_STORAGE_KEY = "all-things-3d-printing-preferences";
 const BACKUP_FORMAT = "all-things-3d-printing";
-const BACKUP_VERSION = 1;
+const BACKUP_VERSION = 2;
 const MAX_BACKUP_FILE_BYTES = 1_100_000;
 const MAX_CATEGORIES_BYTES = 1_000_000;
 const BLOCKED_FAVICON_HOST_SUFFIXES = [
@@ -160,22 +160,35 @@ async function api(method = "GET", body) {
     try {
       const saved = JSON.parse(localStorage.getItem(LIBRARY_STORAGE_KEY) || "null");
       if (saved && Array.isArray(saved.categories) && Number.isSafeInteger(saved.revision)) {
-        return { categories: saved.categories, revision: saved.revision, preferences: savedPreferences, user: { user_id: "local", display_name: "Local editor", is_admin: false } };
+        return { categories: addRuntimeIds(saved.categories), revision: saved.revision, preferences: savedPreferences, user: { user_id: "local", display_name: "Local editor", is_admin: false } };
       }
     } catch {}
-    try {
-      const response = await fetch("./library.json", { cache: "no-store" });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const backup = await response.json();
-      return {
-        categories: Array.isArray(backup.categories) ? backup.categories : [],
-        revision: Number.isSafeInteger(backup.revision) ? backup.revision : 0,
-        preferences: savedPreferences,
-        user: { user_id: "local", display_name: "Local editor", is_admin: false }
-      };
-    } catch {
-      return { categories: [], revision: 0, preferences: savedPreferences, user: { user_id: "local", display_name: "Local editor", is_admin: false } };
+    const response = await fetch("./library.json", { cache: "no-store" });
+    if (!response.ok) throw new ApiError(`Could not load the library index (HTTP ${response.status}).`, response.status);
+    const manifest = await response.json();
+    if (!manifest || !Array.isArray(manifest.categories)) {
+      throw new ApiError("The library index does not contain a category file list.", 500);
     }
+    const categoryFiles = await Promise.all(manifest.categories.map(async file => {
+      if (typeof file !== "string" || !/^categories\/[a-z0-9-]+\/category\.json$/.test(file)) {
+        throw new ApiError("The library index contains an invalid category file path.", 500);
+      }
+      const categoryResponse = await fetch(`./${file}`, { cache: "no-store" });
+      if (!categoryResponse.ok) {
+        throw new ApiError(`Could not load category file "${file}" (HTTP ${categoryResponse.status}).`, categoryResponse.status);
+      }
+      return categoryResponse.json();
+    }));
+    const categories = addRuntimeIds(categoryFiles);
+    if (!validBackupCategories(categories)) {
+      throw new ApiError("One or more category files contain invalid bookmark data.", 500);
+    }
+    return {
+      categories,
+      revision: Number.isSafeInteger(manifest.revision) ? manifest.revision : 0,
+      preferences: savedPreferences,
+      user: { user_id: "local", display_name: "Local editor", is_admin: false }
+    };
   }
   if (method === "PUT") {
     const latest = await api("GET");
@@ -350,7 +363,7 @@ function getHelpTourSteps() {
     {
       selector: "#change-user",
       title: "Switch accounts",
-      description: "Updates published by repository maintainers are shared through library.json."
+      description: "Updates published by repository maintainers are shared through the category files in the categories folder."
     }
   ];
 }
@@ -434,6 +447,27 @@ function validateCategory(category) {
     typeof category.name === "string" && Array.isArray(category.bookmarks);
 }
 
+function addRuntimeIds(categories) {
+  if (!Array.isArray(categories)) return categories;
+  return categories.map(category => {
+    if (!category || typeof category !== "object" || Array.isArray(category)) return category;
+    const id = typeof category.id === "string" ? category.id : category.name;
+    return {
+      ...category,
+      id,
+      bookmarks: Array.isArray(category.bookmarks)
+        ? category.bookmarks.map(bookmark => {
+          if (!bookmark || typeof bookmark !== "object" || Array.isArray(bookmark)) return bookmark;
+          return {
+            ...bookmark,
+            id: typeof bookmark.id === "string" ? bookmark.id : JSON.stringify([id, bookmark.url])
+          };
+        })
+        : category.bookmarks
+    };
+  });
+}
+
 function validBackupCategories(value) {
   if (!Array.isArray(value) || value.length > 500) return false;
   const categoryIds = new Set();
@@ -441,7 +475,7 @@ function validBackupCategories(value) {
   for (const category of value) {
     if (
       !category || typeof category !== "object" || Array.isArray(category) ||
-      typeof category.id !== "string" || !category.id.trim() || category.id.length > 64 ||
+      typeof category.id !== "string" || !category.id.trim() || category.id.length > 80 ||
       categoryIds.has(category.id) ||
       typeof category.name !== "string" || !category.name.trim() || category.name.length > 80 ||
       (category.color !== undefined && !Object.prototype.hasOwnProperty.call(ITEM_COLORS, category.color)) ||
@@ -455,7 +489,7 @@ function validBackupCategories(value) {
         : typeof bookmark.faviconUrl === "string" ? safeFaviconUrl(bookmark.faviconUrl) : null;
       if (
         !bookmark || typeof bookmark !== "object" || Array.isArray(bookmark) ||
-        typeof bookmark.id !== "string" || !bookmark.id.trim() || bookmark.id.length > 64 ||
+        typeof bookmark.id !== "string" || !bookmark.id.trim() || bookmark.id.length > 4096 ||
         bookmarkIds.has(bookmark.id) ||
         typeof bookmark.title !== "string" || !bookmark.title.trim() || bookmark.title.length > 120 ||
         typeof bookmark.url !== "string" || bookmark.url.length > 2048 ||
@@ -936,7 +970,16 @@ function downloadBackup(categoryList, libraryRevision, prefix = "all-things-3d-p
     version: BACKUP_VERSION,
     exportedAt: exportedAt.toISOString(),
     revision: libraryRevision,
-    categories: categoryList
+    categories: categoryList.map(category => {
+      const categoryData = { ...category };
+      delete categoryData.id;
+      categoryData.bookmarks = category.bookmarks.map(bookmark => {
+        const bookmarkData = { ...bookmark };
+        delete bookmarkData.id;
+        return bookmarkData;
+      });
+      return categoryData;
+    })
   };
   const blob = new Blob([JSON.stringify(backup)], { type: "application/json" });
   const objectUrl = URL.createObjectURL(blob);
@@ -968,16 +1011,19 @@ async function loadRestoreBackup(file) {
     } catch {
       throw new Error("The file is not valid JSON.");
     }
+    const backupCategories = Array.isArray(backup?.categories)
+      ? addRuntimeIds(backup.categories)
+      : backup?.categories;
     if (
       !backup || typeof backup !== "object" || Array.isArray(backup) ||
-      backup.format !== BACKUP_FORMAT || backup.version !== BACKUP_VERSION ||
+      backup.format !== BACKUP_FORMAT || ![1, BACKUP_VERSION].includes(backup.version) ||
       !Number.isSafeInteger(backup.revision) || backup.revision < 0 ||
       typeof backup.exportedAt !== "string" || !Number.isFinite(Date.parse(backup.exportedAt)) ||
-      !validBackupCategories(backup.categories)
+      !validBackupCategories(backupCategories)
     ) {
       throw new Error("The file is not a supported backup or contains invalid library data.");
     }
-    restoreBackupCategories = backup.categories;
+    restoreBackupCategories = backupCategories;
     restoreBackupMetadata = {
       fileName: file.name,
       exportedAt: backup.exportedAt,

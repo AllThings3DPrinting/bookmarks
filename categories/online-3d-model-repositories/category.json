@@ -1,0 +1,175 @@
+{
+  "name": "Online 3D Model Repositories",
+  "bookmarks": [
+    {
+      "url": "https://marmelow.com/",
+      "color": "default",
+      "notes": "Lamp generator and lithophane generator for 3D printing",
+      "title": "Marmelow"
+    },
+    {
+      "url": "https://www.crealitycloud.com/",
+      "notes": "From Creality.",
+      "title": "Creality Cloud"
+    },
+    {
+      "url": "https://www.makeronline.com/en/",
+      "notes": "From Anycubic.",
+      "title": "MakerOnline"
+    },
+    {
+      "url": "https://makeitreal.eufymake.com/",
+      "notes": "From Eufy Make (formerly Ankermake).",
+      "title": "MakeItReal"
+    },
+    {
+      "url": "https://www.makeroad.com/",
+      "notes": "From SUNLU.",
+      "title": "MakerRoad",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=www.makeroad.com&sz=128"
+    },
+    {
+      "url": "https://makerworld.com/en",
+      "notes": "From Bambu Lab.",
+      "title": "Makerworld"
+    },
+    {
+      "url": "https://nexprint.com/",
+      "notes": "From Elegoo.",
+      "title": "NexPrint",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=nexprint.com&sz=128"
+    },
+    {
+      "url": "https://www.printables.com/",
+      "notes": "From Prusa Research.",
+      "title": "Printables"
+    },
+    {
+      "url": "https://thangs.com/",
+      "color": "default",
+      "notes": "Paid and free models",
+      "title": "Thangs"
+    },
+    {
+      "url": "https://www.thingiverse.com/",
+      "notes": "From Ultimaker.",
+      "title": "Thingiverse",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=www.thingiverse.com&sz=128"
+    },
+    {
+      "url": "https://3dkitbash.com/",
+      "notes": "Premium 3D-printable 3D models of toys.",
+      "title": "3D Kitbash"
+    },
+    {
+      "url": "https://www.3ds.com/products/3dvia",
+      "notes": "",
+      "title": "3D Via"
+    },
+    {
+      "url": "https://www.astroprint.com/",
+      "notes": "",
+      "title": "Astroprint"
+    },
+    {
+      "url": "https://www.cgtrader.com/",
+      "notes": "",
+      "title": "CGtrader"
+    },
+    {
+      "url": "https://cults3d.com/",
+      "notes": "Find, share and sell 3D print files.",
+      "title": "Cults"
+    },
+    {
+      "url": "https://free3d.com/",
+      "notes": "Free and premium 3D models.",
+      "title": "Free3D"
+    },
+    {
+      "url": "https://grabcad.com/",
+      "notes": "",
+      "title": "GrabCAD"
+    },
+    {
+      "url": "https://makerrepo.com/",
+      "notes": "Git-based platform to share and collaborate on parametric CAD models.",
+      "title": "MakerRepo"
+    },
+    {
+      "url": "https://www.myminifactory.com/",
+      "notes": "3D print files for tabletop gaming, toys, gadgets.",
+      "title": "MyMiniFactory"
+    },
+    {
+      "url": "https://pinshape.com/",
+      "notes": "Find, share and sell 3D print files.",
+      "title": "Pinshape",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=pinshape.com&sz=128"
+    },
+    {
+      "url": "https://printpal.io/explore",
+      "notes": "Model-sharing + marketplace + AI tool + manufacturing platform.",
+      "title": "PrintPal"
+    },
+    {
+      "url": "https://redpah.com/",
+      "notes": "",
+      "title": "Redpah"
+    },
+    {
+      "url": "https://www.sculpteo.com/en/",
+      "notes": "",
+      "title": "Sculpteo"
+    },
+    {
+      "url": "https://shapeways.com/",
+      "notes": "",
+      "title": "Shapeways"
+    },
+    {
+      "url": "https://sketchfab.com/",
+      "notes": "",
+      "title": "SketchFab"
+    },
+    {
+      "url": "https://3d.si.edu/",
+      "color": "default",
+      "notes": "3D scanned objects of the museums items",
+      "title": "Smithsonian"
+    },
+    {
+      "url": "https://space.snapmaker.com/en?tab=home-featured",
+      "color": "default",
+      "notes": "",
+      "title": "Snapmaker Space"
+    },
+    {
+      "url": "https://www.turbosquid.com/",
+      "notes": "",
+      "title": "Turbosquid"
+    },
+    {
+      "url": "https://youmagine.com/",
+      "notes": "Community for RC creators and makers.",
+      "title": "YouMagine"
+    },
+    {
+      "url": "https://github.com/manyfold3d/manyfold",
+      "notes": "",
+      "title": "Manyfold"
+    },
+    {
+      "url": "https://www.printstash.org/en/",
+      "notes": "Self-hosted library for 3D print files that tracks G-code revisions, slicer settings, and print results, with Moonraker/Klipper printing.",
+      "title": "PrintStash"
+    },
+    {
+      "url": "https://www.yeggi.com/",
+      "color": "default",
+      "notes": "is like a search engine for model files so its a mix of everything but its kinda trash too",
+      "title": "Yeggi",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=www.yeggi.com&sz=128"
+    }
+  ]
+}

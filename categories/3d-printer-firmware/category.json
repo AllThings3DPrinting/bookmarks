@@ -1,0 +1,76 @@
+{
+  "name": "3D Printer Firmware",
+  "color": "default",
+  "bookmarks": [
+    {
+      "url": "https://github.com/NAK3DDesigns/CR-30-Firmware",
+      "notes": "Creality CR-30 Belt Printer.",
+      "title": "CR-30 Firmware"
+    },
+    {
+      "url": "https://github.com/makerbot/G3Firmware",
+      "notes": "The firmware for generation 3 and later RepRap electronics.",
+      "title": "G3Firmware"
+    },
+    {
+      "url": "https://github.com/grbl/grbl",
+      "notes": "CNC milling controller written in optimized C that will run on a straight Arduino.",
+      "title": "Grbl"
+    },
+    {
+      "url": "https://github.com/Klipper3d/klipper",
+      "notes": "Offloads processing to a host for faster, more precise printing with advanced features.",
+      "title": "Klipper"
+    },
+    {
+      "url": "https://github.com/MarlinFirmware/Marlin",
+      "notes": "Marlin is an one of the most widely used firmware.",
+      "title": "Marlin"
+    },
+    {
+      "url": "https://github.com/prusa3d/Prusa-Firmware",
+      "notes": "Custom firmware for Prusa printers, based on Marlin.",
+      "title": "Prusa Firmware"
+    },
+    {
+      "url": "https://github.com/Duet3D/RepRapFirmware",
+      "notes": "Highly customizable firmware with strong network capabilities and web-based control.",
+      "title": "RepRap Firmware"
+    },
+    {
+      "url": "https://github.com/repetier/Repetier-Firmware",
+      "notes": "Supports multiple extruders, network connectivity, and a web interface.",
+      "title": "Repetier-Firmware"
+    },
+    {
+      "url": "https://github.com/somakeit/SMI-Taz-Firmware",
+      "notes": "Marlin firmware for the Lulzbot Taz 3 with the E3Dv6 head.",
+      "title": "SMI-Taz-Firmware"
+    },
+    {
+      "url": "https://github.com/jetty840/Sailfish-MightyBoardFirmware",
+      "notes": "Sailfish, faster than a Marlin.",
+      "title": "Sailfish"
+    },
+    {
+      "url": "https://github.com/Smoothieware/Smoothieware",
+      "notes": "CNC controller written in Object-Oriented C++.",
+      "title": "Smoothieware"
+    },
+    {
+      "url": "https://github.com/kliment/Sprinter",
+      "notes": "Firmware for RepRap printers and similar devices.",
+      "title": "Sprinter"
+    },
+    {
+      "url": "https://github.com/Traumflug/Teacup_Firmware",
+      "notes": "Firmware for RepRap and other 3D printers.",
+      "title": "Teacup_Firmware"
+    },
+    {
+      "url": "https://github.com/th3dstudio/UnifiedFirmware",
+      "notes": "Both 8 bit and 32 bit based machines/boards.",
+      "title": "UnifiedFirmware"
+    }
+  ]
+}

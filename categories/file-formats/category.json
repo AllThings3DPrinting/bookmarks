@@ -1,0 +1,65 @@
+{
+  "name": "File Formats",
+  "bookmarks": [
+    {
+      "url": "https://en.wikipedia.org/wiki/3D_Manufacturing_Format",
+      "notes": "License: Open; Encoding: Compressed XML; Features: geometry, material, metadata, signature, texture, thumbnail",
+      "title": "3MF"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/ACIS#File_format",
+      "notes": "Encoding: text or binary",
+      "title": "ACIS"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Additive_Manufacturing_File_Format",
+      "notes": "License: Open; Encoding: Zipped XML; Features: color, constellations, curved triangles, formulas, geometry, material, metadata",
+      "title": "AMF"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/KeyCreator",
+      "notes": "License: Proprietary",
+      "title": "CKD"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/.dwg",
+      "notes": "License: Proprietary; Encoding: OpenXPS",
+      "title": "DWG (Drawing)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/AutoCAD_DXF",
+      "notes": "License: Proprietary; Encoding: text/binary",
+      "title": "DXF (Drawing Exchange Format)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Design_Web_Format",
+      "notes": "Encoding: OpenXPS; Features: Communicate design information",
+      "title": "DWF (Design Web Format)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/IGES",
+      "notes": "License: Vendor-neutral; Encoding: text",
+      "title": "IGES (Initial Graphics Exchange Specification)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wavefront_.obj_file",
+      "notes": "License: Open; Encoding: text; Features: geometry",
+      "title": "OBJ (Object)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/PLY_(file_format)",
+      "notes": "License: Open; Encoding: text or binary; Features: color, geometry, normals, texture, transparency",
+      "title": "PLY (Polygon File Format)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/STL_(file_format)",
+      "notes": "License: Proprietary; Encoding: text or binary; Features: geometry, normals",
+      "title": "STL"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/ISO_10303",
+      "notes": "License: ISO",
+      "title": "STEP"
+    }
+  ]
+}

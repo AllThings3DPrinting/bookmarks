@@ -1,0 +1,34 @@
+{
+  "name": "Marketplaces",
+  "bookmarks": [
+    {
+      "url": "https://microscape.us/",
+      "notes": "Minature scale 3D printed architectural models.",
+      "title": "Microscape",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=microscape.us&sz=128"
+    },
+    {
+      "url": "https://www.igo3d.com/",
+      "notes": "3D printing online store.",
+      "title": "iGo3D"
+    },
+    {
+      "url": "https://slickdeals.net/",
+      "color": "default",
+      "notes": "",
+      "title": "Slickdeals"
+    },
+    {
+      "url": "https://www.amazon.com/JVSEYTE-Plastic-Cleaning-Adhesive-Stickers/dp/B0CPKZJHJC?th=1",
+      "color": "default",
+      "notes": "",
+      "title": "Bed Scraper on Amazon"
+    },
+    {
+      "url": "https://3dprintingdeals.com/",
+      "color": "default",
+      "notes": "",
+      "title": "3D Printing Deals"
+    }
+  ]
+}

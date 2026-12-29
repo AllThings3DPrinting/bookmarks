@@ -1,0 +1,36 @@
+{
+  "name": "Cool Projects",
+  "color": "default",
+  "bookmarks": [
+    {
+      "url": "https://makerworld.com/en/models/856330-gridfinity-ruler-mkii-7-unit-length#profileId-805694",
+      "color": "default",
+      "notes": "",
+      "title": "Gridfinity Ruler"
+    },
+    {
+      "url": "https://makerworld.com/en/collections/34962177-snapmaker-u1",
+      "color": "default",
+      "notes": "",
+      "title": "Snapmaker U1 Prints"
+    },
+    {
+      "url": "https://makerworld.com/en/models/625511-aa-aaa-battery-magazine-desktop-holder#profileId-549910",
+      "color": "default",
+      "notes": "",
+      "title": "Stand for Both Battery Storages"
+    },
+    {
+      "url": "https://makerworld.com/en/models/520017-aa-battery-magazine?from=search#profileId-458121",
+      "color": "default",
+      "notes": "",
+      "title": "Spring Loaded AA Battery Storage"
+    },
+    {
+      "url": "https://makerworld.com/en/models/506368-aaa-battery-magazine#profileId-422086",
+      "color": "default",
+      "notes": "",
+      "title": "Spring Loaded AAA Battery Storage"
+    }
+  ]
+}
